@@ -1,0 +1,19 @@
+{
+  "last_run_utc": "2026-12-05T02:50:34Z",
+  "last_run_brt": "2026-12-04 23:50:34",
+  "status": "ok",
+  "graph_version": "v20.0",
+  "page_id": "1136928949495517",
+  "posts_checked": 25,
+  "videos_checked": 15,
+  "candidates_found": 521,
+  "replies_sent": 5,
+  "pending_remaining": 516,
+  "newest_replied_utc": "2026-12-05T02:48:45",
+  "oldest_replied_utc": "2026-12-04T21:14:32",
+  "self_healed": [
+    "ftp_blocked_saved_to_repo"
+  ],
+  "error": null,
+  "ftp_sync": "fallback_repo:Falha de login FTP (530): 530 User cannot log in, home directory inaccessible."
+}
