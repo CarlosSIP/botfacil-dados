@@ -1,8 +1,508 @@
 {
-  "total_respostas": 317,
+  "total_respostas": 367,
   "total_pessoas_unicas": 181,
-  "total_reacoes": 374,
+  "total_reacoes": 424,
   "historico": [
+    {
+      "id": 704,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1680527702945812",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_704",
+      "mensagem": "Muito obrigado pelo carinho e pela força de sempre! Tamo junto! 🙏🎶",
+      "data_hora": "2026-12-05 12:47:07"
+    },
+    {
+      "id": 703,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2397182051028780",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_703",
+      "mensagem": "Valeu! Um abraço bem apertado e obrigado pelo apoio! 🙏",
+      "data_hora": "2026-12-05 12:46:51"
+    },
+    {
+      "id": 702,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2073134256680837",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_702",
+      "mensagem": "Seu carinho faz toda a diferença pra nós! Gratidão imensa! 🤠❤️",
+      "data_hora": "2026-12-05 12:46:35"
+    },
+    {
+      "id": 701,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1753737396310788",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_701",
+      "mensagem": "Que alegria ver sua mensagem! Muito obrigado de coração! 👏✨",
+      "data_hora": "2026-12-05 12:46:20"
+    },
+    {
+      "id": 700,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1920143802285415",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_700",
+      "mensagem": "Obrigado por deixar sua força aqui com a gente! Grande abraço! 🤝",
+      "data_hora": "2026-12-05 12:46:05"
+    },
+    {
+      "id": 699,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1069531172865016",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_699",
+      "mensagem": "Valeu demais pelo carinho! Tamo junto na caminhada da música! 🎶🙏",
+      "data_hora": "2026-12-05 12:45:51"
+    },
+    {
+      "id": 698,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1686106189711185",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_698",
+      "mensagem": "Gratidão de coração por acompanhar nosso trabalho! Que Deus te abençoe! ❤️",
+      "data_hora": "2026-12-05 12:45:38"
+    },
+    {
+      "id": 697,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1923375115292710",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_697",
+      "mensagem": "Ficamos felizes demais com o seu apoio! Um forte abraço! 🤠🎸",
+      "data_hora": "2026-12-05 12:45:26"
+    },
+    {
+      "id": 696,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2386622198817215",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_696",
+      "mensagem": "Muito obrigado pelo carinho e pela força de sempre! Tamo junto! 🙏🎶",
+      "data_hora": "2026-12-05 12:45:12"
+    },
+    {
+      "id": 695,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1466367842339607",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_695",
+      "mensagem": "Valeu! Um abraço bem apertado e obrigado pelo apoio! 🙏",
+      "data_hora": "2026-12-05 12:44:57"
+    },
+    {
+      "id": 694,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1822828335664084",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_694",
+      "mensagem": "Seu carinho faz toda a diferença pra nós! Gratidão imensa! 🤠❤️",
+      "data_hora": "2026-12-05 12:44:44"
+    },
+    {
+      "id": 693,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2038114656827230",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_693",
+      "mensagem": "Que alegria ver sua mensagem! Muito obrigado de coração! 👏✨",
+      "data_hora": "2026-12-05 12:44:31"
+    },
+    {
+      "id": 692,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2940471159668415",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_692",
+      "mensagem": "Obrigado por deixar sua força aqui com a gente! Grande abraço! 🤝",
+      "data_hora": "2026-12-05 12:44:18"
+    },
+    {
+      "id": 691,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1648475666211386",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_691",
+      "mensagem": "Valeu demais pelo carinho! Tamo junto na caminhada da música! 🎶🙏",
+      "data_hora": "2026-12-05 12:44:05"
+    },
+    {
+      "id": 690,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1456929406068505",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_690",
+      "mensagem": "Gratidão de coração por acompanhar nosso trabalho! Que Deus te abençoe! ❤️",
+      "data_hora": "2026-12-05 12:43:50"
+    },
+    {
+      "id": 689,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2358675244971700",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_689",
+      "mensagem": "Ficamos felizes demais com o seu apoio! Um forte abraço! 🤠🎸",
+      "data_hora": "2026-12-05 12:43:35"
+    },
+    {
+      "id": 688,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1626951769473946",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_688",
+      "mensagem": "Muito obrigado pelo carinho e pela força de sempre! Tamo junto! 🙏🎶",
+      "data_hora": "2026-12-05 12:43:22"
+    },
+    {
+      "id": 687,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1664591211830924",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_687",
+      "mensagem": "Valeu! Um abraço bem apertado e obrigado pelo apoio! 🙏",
+      "data_hora": "2026-12-05 12:43:09"
+    },
+    {
+      "id": 686,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1131662346402751",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_686",
+      "mensagem": "Seu carinho faz toda a diferença pra nós! Gratidão imensa! 🤠❤️",
+      "data_hora": "2026-12-05 12:43:00"
+    },
+    {
+      "id": 685,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1732509348445556",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_685",
+      "mensagem": "Que alegria ver sua mensagem! Muito obrigado de coração! 👏✨",
+      "data_hora": "2026-12-05 12:42:46"
+    },
+    {
+      "id": 684,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1202094645499121",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_684",
+      "mensagem": "Obrigado por deixar sua força aqui com a gente! Grande abraço! 🤝",
+      "data_hora": "2026-12-05 12:42:37"
+    },
+    {
+      "id": 683,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1155262497419250",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_683",
+      "mensagem": "Valeu demais pelo carinho! Tamo junto na caminhada da música! 🎶🙏",
+      "data_hora": "2026-12-05 12:42:23"
+    },
+    {
+      "id": 682,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2291864655018198",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_682",
+      "mensagem": "Gratidão de coração por acompanhar nosso trabalho! Que Deus te abençoe! ❤️",
+      "data_hora": "2026-12-05 12:42:11"
+    },
+    {
+      "id": 681,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2174925933097076",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_681",
+      "mensagem": "Ficamos felizes demais com o seu apoio! Um forte abraço! 🤠🎸",
+      "data_hora": "2026-12-05 12:41:57"
+    },
+    {
+      "id": 680,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2090490948115705",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_680",
+      "mensagem": "Muito obrigado pelo carinho e pela força de sempre! Tamo junto! 🙏🎶",
+      "data_hora": "2026-12-05 12:41:43"
+    },
+    {
+      "id": 679,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1702711718124590",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_679",
+      "mensagem": "Valeu! Um abraço bem apertado e obrigado pelo apoio! 🙏",
+      "data_hora": "2026-12-05 12:41:11"
+    },
+    {
+      "id": 678,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1192136327107617",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_678",
+      "mensagem": "Seu carinho faz toda a diferença pra nós! Gratidão imensa! 🤠❤️",
+      "data_hora": "2026-12-05 12:40:58"
+    },
+    {
+      "id": 677,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_29391597867135199",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_677",
+      "mensagem": "Que alegria ver sua mensagem! Muito obrigado de coração! 👏✨",
+      "data_hora": "2026-12-05 12:40:46"
+    },
+    {
+      "id": 676,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2086595682747203",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_676",
+      "mensagem": "Obrigado por deixar sua força aqui com a gente! Grande abraço! 🤝",
+      "data_hora": "2026-12-05 12:40:31"
+    },
+    {
+      "id": 675,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1852229579326895",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_675",
+      "mensagem": "Valeu demais pelo carinho! Tamo junto na caminhada da música! 🎶🙏",
+      "data_hora": "2026-12-05 12:40:16"
+    },
+    {
+      "id": 674,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1709075933946494",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_674",
+      "mensagem": "Gratidão de coração por acompanhar nosso trabalho! Que Deus te abençoe! ❤️",
+      "data_hora": "2026-12-05 12:40:02"
+    },
+    {
+      "id": 673,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1435414505339992",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_673",
+      "mensagem": "Ficamos felizes demais com o seu apoio! Um forte abraço! 🤠🎸",
+      "data_hora": "2026-12-05 12:39:48"
+    },
+    {
+      "id": 672,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1819523502651242",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_672",
+      "mensagem": "Muito obrigado pelo carinho e pela força de sempre! Tamo junto! 🙏🎶",
+      "data_hora": "2026-12-05 12:39:33"
+    },
+    {
+      "id": 671,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1029091919587841",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_671",
+      "mensagem": "Valeu! Um abraço bem apertado e obrigado pelo apoio! 🙏",
+      "data_hora": "2026-12-05 12:39:20"
+    },
+    {
+      "id": 670,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1148895791389263",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_670",
+      "mensagem": "Seu carinho faz toda a diferença pra nós! Gratidão imensa! 🤠❤️",
+      "data_hora": "2026-12-05 12:39:07"
+    },
+    {
+      "id": 669,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2382971132479009",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_669",
+      "mensagem": "Que alegria ver sua mensagem! Muito obrigado de coração! 👏✨",
+      "data_hora": "2026-12-05 12:38:55"
+    },
+    {
+      "id": 668,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1519042566734982",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_668",
+      "mensagem": "Obrigado por deixar sua força aqui com a gente! Grande abraço! 🤝",
+      "data_hora": "2026-12-05 12:38:41"
+    },
+    {
+      "id": 667,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1441817668032675",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_667",
+      "mensagem": "Valeu demais pelo carinho! Tamo junto na caminhada da música! 🎶🙏",
+      "data_hora": "2026-12-05 12:38:28"
+    },
+    {
+      "id": 666,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1677907401016067",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_666",
+      "mensagem": "Gratidão de coração por acompanhar nosso trabalho! Que Deus te abençoe! ❤️",
+      "data_hora": "2026-12-05 12:38:14"
+    },
+    {
+      "id": 665,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1483701657188849",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_665",
+      "mensagem": "Ficamos felizes demais com o seu apoio! Um forte abraço! 🤠🎸",
+      "data_hora": "2026-12-05 12:38:01"
+    },
+    {
+      "id": 664,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1821286965834234",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_664",
+      "mensagem": "Muito obrigado pelo carinho e pela força de sempre! Tamo junto! 🙏🎶",
+      "data_hora": "2026-12-05 12:37:50"
+    },
+    {
+      "id": 663,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_30503743299215879",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_663",
+      "mensagem": "Valeu! Um abraço bem apertado e obrigado pelo apoio! 🙏",
+      "data_hora": "2026-12-05 12:37:37"
+    },
+    {
+      "id": 662,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2259770251614752",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_662",
+      "mensagem": "Seu carinho faz toda a diferença pra nós! Gratidão imensa! 🤠❤️",
+      "data_hora": "2026-12-05 12:37:24"
+    },
+    {
+      "id": 661,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1877194593273943",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_661",
+      "mensagem": "Que alegria ver sua mensagem! Muito obrigado de coração! 👏✨",
+      "data_hora": "2026-12-05 12:37:11"
+    },
+    {
+      "id": 660,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1494811782582162",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_660",
+      "mensagem": "Obrigado por deixar sua força aqui com a gente! Grande abraço! 🤝",
+      "data_hora": "2026-12-05 12:36:59"
+    },
+    {
+      "id": 659,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2560074227849387",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_659",
+      "mensagem": "Valeu demais pelo carinho! Tamo junto na caminhada da música! 🎶🙏",
+      "data_hora": "2026-12-05 12:36:43"
+    },
+    {
+      "id": 658,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1630473198762972",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_658",
+      "mensagem": "Gratidão de coração por acompanhar nosso trabalho! Que Deus te abençoe! ❤️",
+      "data_hora": "2026-12-05 12:36:29"
+    },
+    {
+      "id": 657,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1452660320408730",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_657",
+      "mensagem": "Ficamos felizes demais com o seu apoio! Um forte abraço! 🤠🎸",
+      "data_hora": "2026-12-05 12:36:16"
+    },
+    {
+      "id": 656,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_40388133854168631",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_656",
+      "mensagem": "Muito obrigado pelo carinho e pela força de sempre! Tamo junto! 🙏🎶",
+      "data_hora": "2026-12-05 12:36:03"
+    },
+    {
+      "id": 655,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1805248734138648",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_655",
+      "mensagem": "Valeu! Um abraço bem apertado e obrigado pelo apoio! 🙏",
+      "data_hora": "2026-12-05 12:35:48"
+    },
     {
       "id": 654,
       "tipo": "resposta",
