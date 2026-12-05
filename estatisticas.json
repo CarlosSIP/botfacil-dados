@@ -1,8 +1,58 @@
 {
-  "total_respostas": 367,
+  "total_respostas": 372,
   "total_pessoas_unicas": 181,
-  "total_reacoes": 424,
+  "total_reacoes": 429,
   "historico": [
+    {
+      "id": 709,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_2346365879548320",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_709",
+      "mensagem": "Obrigado por deixar sua força aqui com a gente! Grande abraço! 🤝",
+      "data_hora": "2026-12-05 12:53:49"
+    },
+    {
+      "id": 708,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1468659752114810",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_708",
+      "mensagem": "Valeu demais pelo carinho! Tamo junto na caminhada da música! 🎶🙏",
+      "data_hora": "2026-12-05 12:53:36"
+    },
+    {
+      "id": 707,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_4726091590967080",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_707",
+      "mensagem": "Gratidão de coração por acompanhar nosso trabalho! Que Deus te abençoe! ❤️",
+      "data_hora": "2026-12-05 12:53:23"
+    },
+    {
+      "id": 706,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1699250308661277",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_706",
+      "mensagem": "Ficamos felizes demais com o seu apoio! Um forte abraço! 🤠🎸",
+      "data_hora": "2026-12-05 12:53:08"
+    },
+    {
+      "id": 705,
+      "tipo": "resposta",
+      "comment_id": "122114086406431027_1708116117459302",
+      "user_id": "fa",
+      "post_id": "1136928949495517_122114086406431027",
+      "variacao_id": "var_705",
+      "mensagem": "Muito obrigado pelo carinho e pela força de sempre! Tamo junto! 🙏🎶",
+      "data_hora": "2026-12-05 12:52:56"
+    },
     {
       "id": 704,
       "tipo": "resposta",
