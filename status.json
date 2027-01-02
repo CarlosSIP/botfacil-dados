@@ -1,27 +1,29 @@
 {
-  "last_run_utc": "2027-01-02T08:28:45Z",
-  "last_run_brt": "2027-01-02 05:28:45",
+  "last_run_utc": "2027-01-02T13:38:40Z",
+  "last_run_brt": "2027-01-02 10:38:40",
   "status": "ok",
   "engine": "smart_radar_v4_fb_ig",
   "graph_version": "v20.0",
   "page_id": "1136928949495517",
   "ig_user_id": "17841427880540563",
   "ig_username": "ruanlevioficial",
-  "api_calls": 33,
+  "api_calls": 55,
   "objects_skipped_by_radar": 30,
   "objects_scanned": 10,
-  "waves_executed": 0,
-  "replies_sent": 0,
-  "fb_replies_sent": 0,
-  "ig_replies_sent": 0,
+  "waves_executed": 1,
+  "replies_sent": 12,
+  "fb_replies_sent": 7,
+  "ig_replies_sent": 5,
   "hot_pending_remaining": 0,
   "pending_remaining_estimate": 0,
-  "newest_replied_utc": null,
-  "oldest_replied_utc": null,
-  "duration_seconds": 29.0,
+  "newest_replied_utc": "2027-01-02T13:37:16",
+  "oldest_replied_utc": "2027-01-02T09:53:47",
+  "duration_seconds": 160.8,
   "self_healed": [
-    "stats_loaded_from_repo_cache"
+    "stats_loaded_from_repo_cache",
+    "ftp_blocked_saved_to_repo"
   ],
   "error": null,
-  "public_encryption": "up_to_date"
+  "public_encryption": "up_to_date",
+  "ftp_sync": "fallback_repo:Falha de login FTP (530): 530 User cannot log in, home directory inaccessible."
 }
